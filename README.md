@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/drive/1UF-4tdxOz3QJB9Sgb-4aMi
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+Make sure to replace services/firebase.ts 31 line with your API KEY
