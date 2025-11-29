@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of FeelsU - Your Vibe Check",
+  "description": "The AI that actually gets you. Track moods, vent freely, and vibe check your mental state.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
