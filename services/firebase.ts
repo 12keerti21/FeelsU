@@ -28,7 +28,7 @@ import { UserProfile, OnboardingData, SentimentData, DailyCheckIn, JournalEntry 
 // CONFIGURATION
 // ------------------------------------------------------------------
 const firebaseConfig = {
-  apiKey: "AIzaSyDFq9OFDoSRWSWwE2ITJ6iiNW48EnPqRNo".trim(),
+  apiKey: "YOUR_API_KEY".trim(),
   authDomain: "feelsu-c5596.firebaseapp.com".trim(),
   projectId: "feelsu-c5596".trim(),
   storageBucket: "feelsu-c5596.firebasestorage.app".trim(),
